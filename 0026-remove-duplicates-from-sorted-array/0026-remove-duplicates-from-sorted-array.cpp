@@ -1,20 +1,23 @@
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
-        int cnt = 1;
-        int n = nums.size();
-        if(n==1) return cnt;
-        int i=1,j=1;
-        while(j<n)
-        {
-            while(j<n && nums[j] == nums[i-1]) j++;
-            if(j<n)
+        if(nums.size()==1) return 1;
+        int j = 0;
+        int i = 0;
+       while(i<nums.size() && j<nums.size())
+       {
+            
+            while(j<nums.size() && nums[i]==nums[j])
             {
-                swap(nums[i],nums[j]);
-                i++;
                 j++;
-            } 
-        }
-        return i;
+            }
+            if(j<nums.size())
+            {
+            i++;
+            swap(nums[i],nums[j]);
+            j++;
+            }
+       } 
+       return i+1;
     }
 };
