@@ -144,6 +144,7 @@
 | [2761-prime-pairs-with-target-sum](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2761-prime-pairs-with-target-sum) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -208,6 +209,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3524-find-x-value-of-array-i) |
 ## Recursion
 |  |
@@ -311,6 +313,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1480-running-sum-of-1d-array) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Binary Search
 |  |
 | ------- |
@@ -409,4 +412,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0128-longest-consecutive-sequence) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
