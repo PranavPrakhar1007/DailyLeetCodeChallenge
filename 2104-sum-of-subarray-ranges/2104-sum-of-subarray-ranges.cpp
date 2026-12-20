@@ -2,20 +2,35 @@ class Solution {
 public:
     long long subArrayRanges(vector<int>& nums) {
         int n = nums.size();
-        long long sum = 0;
+        long long total = 0;
+        stack<int> st;
 
-        for (int i = 0; i < n; i++) {
-            int mn = nums[i];
-            int mx = nums[i];
-
-            for (int j = i; j < n; j++) {
-                mn = min(mn, nums[j]);
-                mx = max(mx, nums[j]);
-
-                sum += mx - mn;
+        // 1. Subtract sum of subarray minimums
+        for (int i = 0; i <= n; i++) {
+            while (!st.empty() && (i == n || nums[st.top()] >= nums[i])) {
+                int mid = st.top();
+                st.pop();
+                long long left = mid - (st.empty() ? -1 : st.top());
+                long long right = i - mid;
+                total -= 1LL * nums[mid] * left * right;
             }
+            st.push(i);
         }
 
-        return sum;
+        while (!st.empty()) st.pop(); // clear sentinel
+
+        // 2. Add sum of subarray maximums
+        for (int i = 0; i <= n; i++) {
+            while (!st.empty() && (i == n || nums[st.top()] <= nums[i])) {
+                int mid = st.top();
+                st.pop();
+                long long left = mid - (st.empty() ? -1 : st.top());
+                long long right = i - mid;
+                total += 1LL * nums[mid] * left * right;
+            }
+            st.push(i);
+        }
+
+        return total;
     }
 };
