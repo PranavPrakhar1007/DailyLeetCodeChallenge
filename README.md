@@ -137,6 +137,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2404-most-frequent-even-element](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2404-most-frequent-even-element) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
@@ -289,6 +290,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0020-valid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1096-brace-expansion-ii) |
+| [2104-sum-of-subarray-ranges](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2104-sum-of-subarray-ranges) |
 ## Number Theory
 |  |
 | ------- |
@@ -419,4 +421,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
