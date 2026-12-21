@@ -425,4 +425,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2104-sum-of-subarray-ranges) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
