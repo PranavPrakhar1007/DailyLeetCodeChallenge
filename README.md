@@ -447,4 +447,5 @@
 | [1757-recyclable-and-low-fat-products](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1873-calculate-special-bonus) |
 | [3436-find-valid-emails](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3436-find-valid-emails) |
+| [3465-find-products-with-valid-serial-numbers](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3465-find-products-with-valid-serial-numbers) |
 <!---LeetCode Topics End-->
