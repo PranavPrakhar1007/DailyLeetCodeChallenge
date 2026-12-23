@@ -439,6 +439,7 @@
 | [0511-game-play-analysis-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0511-game-play-analysis-i) |
 | [0584-find-customer-referee](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0595-big-countries) |
+| [0596-classes-with-at-least-5-students](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0596-classes-with-at-least-5-students) |
 | [0610-triangle-judgement](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0620-not-boring-movies) |
 | [1148-article-views-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1148-article-views-i) |
