@@ -447,6 +447,7 @@
 | [1179-reformat-department-table](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1179-reformat-department-table) |
 | [1193-monthly-transactions-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1193-monthly-transactions-i) |
 | [1211-queries-quality-and-percentage](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1211-queries-quality-and-percentage) |
+| [1393-capital-gainloss](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1393-capital-gainloss) |
 | [1517-find-users-with-valid-e-mails](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1667-fix-names-in-a-table) |
