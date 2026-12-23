@@ -444,6 +444,7 @@
 | [1527-patients-with-a-condition](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1683-invalid-tweets) |
+| [1729-find-followers-count](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1757-recyclable-and-low-fat-products) |
 | [1873-calculate-special-bonus](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1873-calculate-special-bonus) |
 | [3436-find-valid-emails](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3436-find-valid-emails) |
