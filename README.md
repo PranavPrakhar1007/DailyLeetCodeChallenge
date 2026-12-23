@@ -444,6 +444,7 @@
 | [0620-not-boring-movies](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0620-not-boring-movies) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1148-article-views-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1148-article-views-i) |
+| [1193-monthly-transactions-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1193-monthly-transactions-i) |
 | [1517-find-users-with-valid-e-mails](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1667-fix-names-in-a-table) |
