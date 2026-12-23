@@ -442,6 +442,7 @@
 | [0596-classes-with-at-least-5-students](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0596-classes-with-at-least-5-students) |
 | [0610-triangle-judgement](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0610-triangle-judgement) |
 | [0620-not-boring-movies](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0620-not-boring-movies) |
+| [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1148-article-views-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1148-article-views-i) |
 | [1517-find-users-with-valid-e-mails](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1517-find-users-with-valid-e-mails) |
 | [1527-patients-with-a-condition](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1527-patients-with-a-condition) |
