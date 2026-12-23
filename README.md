@@ -435,6 +435,7 @@
 ## Database
 |  |
 | ------- |
+| [0511-game-play-analysis-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0511-game-play-analysis-i) |
 | [0584-find-customer-referee](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0595-big-countries) |
 | [0610-triangle-judgement](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0610-triangle-judgement) |
