@@ -17,6 +17,7 @@
 | [0258-add-digits](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0412-fizz-buzz) |
@@ -463,4 +464,8 @@
 | [1890-the-latest-login-in-2020](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1890-the-latest-login-in-2020) |
 | [3436-find-valid-emails](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3436-find-valid-emails) |
 | [3465-find-products-with-valid-serial-numbers](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3465-find-products-with-valid-serial-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
