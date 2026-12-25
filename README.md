@@ -23,6 +23,7 @@
 | [0412-fizz-buzz](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0779-k-th-symbol-in-grammar) |
 | [0836-rectangle-overlap](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0836-rectangle-overlap) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -259,6 +260,7 @@
 | [0268-missing-number](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [0397-integer-replacement](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0397-integer-replacement) |
+| [0672-bulb-switcher-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0779-k-th-symbol-in-grammar) |
 ## Matrix
 |  |
@@ -423,6 +425,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1096-brace-expansion-ii) |
 ## Union-Find
 |  |
@@ -468,4 +471,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
