@@ -43,6 +43,7 @@
 | [3524-find-x-value-of-array-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3894-traffic-signal-color](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -66,6 +67,7 @@
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3498-reverse-degree-of-a-string](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -77,6 +79,7 @@
 | [1929-concatenation-of-array](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3498-reverse-degree-of-a-string](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
