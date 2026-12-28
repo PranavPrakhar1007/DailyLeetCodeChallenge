@@ -159,6 +159,7 @@
 | [3524-find-x-value-of-array-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -334,6 +335,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
