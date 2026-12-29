@@ -165,6 +165,7 @@
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
@@ -240,6 +241,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Recursion
 |  |
 | ------- |
@@ -279,6 +281,7 @@
 | [0397-integer-replacement](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0397-integer-replacement) |
 | [0672-bulb-switcher-ii](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0779-k-th-symbol-in-grammar) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Matrix
 |  |
 | ------- |
@@ -521,4 +524,16 @@
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0493-reverse-pairs) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
