@@ -368,6 +368,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0704-binary-search) |
@@ -543,4 +544,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
