@@ -519,6 +519,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0075-sort-colors) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -548,4 +549,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0278-first-bad-version) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/PranavPrakhar1007/DailyLeetCodeChallenge/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
